@@ -1,0 +1,13 @@
+agentbank_profile:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      user: your_user
+      password: your_password
+      port: 5432
+      dbname: agentbank
+      schema: telemetry
+      threads: 4
+      connect_timeout: 10

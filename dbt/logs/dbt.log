@@ -1,0 +1,1172 @@
+[0m23:51:02.917720 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10460b8c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1061d3890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1061d3ed0>]}
+
+
+============================== 23:51:02.920115 | 41b226e4-4db6-47a6-bd6e-f4faa9d48e21 ==============================
+[0m23:51:02.920115 [info ] [MainThread]: Running with dbt=1.7.0
+[0m23:51:02.920367 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/Users/jaanudb/agentic-governance-starter/dbt', 'version_check': 'True', 'warn_error': 'None', 'log_path': '/Users/jaanudb/agentic-governance-starter/dbt/logs', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt debug', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m23:51:02.920612 [info ] [MainThread]: dbt version: 1.7.0
+[0m23:51:02.920724 [info ] [MainThread]: python version: 3.13.11
+[0m23:51:02.920824 [info ] [MainThread]: python path: /Users/jaanudb/agentic-governance-starter/.venv/bin/python
+[0m23:51:02.920921 [info ] [MainThread]: os info: macOS-15.6.1-arm64-arm-64bit-Mach-O
+[0m23:51:02.964435 [info ] [MainThread]: Using profiles dir at /Users/jaanudb/agentic-governance-starter/dbt
+[0m23:51:02.964616 [info ] [MainThread]: Using profiles.yml file at /Users/jaanudb/agentic-governance-starter/dbt/profiles.yml
+[0m23:51:02.964728 [info ] [MainThread]: Using dbt_project.yml file at /Users/jaanudb/agentic-governance-starter/dbt/dbt_project.yml
+[0m23:51:02.964899 [info ] [MainThread]: adapter type: postgres
+[0m23:51:02.965003 [info ] [MainThread]: adapter version: 1.7.0
+[0m23:51:03.004571 [info ] [MainThread]: Configuration:
+[0m23:51:03.004725 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:51:03.004839 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:51:03.004938 [info ] [MainThread]: Required dependencies:
+[0m23:51:03.005086 [debug] [MainThread]: Executing "git --help"
+[0m23:51:03.027382 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:51:03.027763 [debug] [MainThread]: STDERR: "b''"
+[0m23:51:03.027903 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:51:03.028031 [info ] [MainThread]: Connection:
+[0m23:51:03.028150 [info ] [MainThread]:   host: localhost
+[0m23:51:03.028247 [info ] [MainThread]:   port: 5432
+[0m23:51:03.028339 [info ] [MainThread]:   user: your_user
+[0m23:51:03.028425 [info ] [MainThread]:   database: agentbank
+[0m23:51:03.028514 [info ] [MainThread]:   schema: telemetry
+[0m23:51:03.028601 [info ] [MainThread]:   connect_timeout: 10
+[0m23:51:03.028692 [info ] [MainThread]:   role: None
+[0m23:51:03.028778 [info ] [MainThread]:   search_path: None
+[0m23:51:03.028865 [info ] [MainThread]:   keepalives_idle: 0
+[0m23:51:03.028954 [info ] [MainThread]:   sslmode: None
+[0m23:51:03.029038 [info ] [MainThread]:   sslcert: None
+[0m23:51:03.029124 [info ] [MainThread]:   sslkey: None
+[0m23:51:03.029208 [info ] [MainThread]:   sslrootcert: None
+[0m23:51:03.029293 [info ] [MainThread]:   application_name: dbt
+[0m23:51:03.029379 [info ] [MainThread]:   retries: 1
+[0m23:51:03.029531 [info ] [MainThread]: Registered adapter: postgres=1.7.0
+[0m23:51:03.037002 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m23:51:03.037404 [debug] [MainThread]: Using postgres connection "debug"
+[0m23:51:03.037509 [debug] [MainThread]: On debug: select 1 as id
+[0m23:51:03.037612 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:51:03.051555 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+[0m23:51:03.052945 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m23:51:03.053072 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m23:51:03.053195 [debug] [MainThread]: On debug: No close available on handle
+[0m23:51:03.053340 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m23:51:03.053465 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:51:03.053576 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "localhost" (::1), port 5432 failed: Connection refused
+  	Is the server running on that host and accepting TCP/IP connections?
+  connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+  	Is the server running on that host and accepting TCP/IP connections?
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:51:03.060015 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_wall_clock_time": 0.17466988, "process_user_time": 1.200353, "process_kernel_time": 0.082105, "process_mem_max_rss": "136314880", "command_success": false, "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m23:51:03.060232 [debug] [MainThread]: Command `dbt debug` failed at 23:51:03.060185 after 0.17 seconds
+[0m23:51:03.060376 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:51:03.060512 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106273100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106989fd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106953350>]}
+[0m23:51:03.060667 [debug] [MainThread]: Flushing usage events
+[0m00:00:03.318556 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105fd38c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107ba3890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107ba3ed0>]}
+
+
+============================== 00:00:03.321045 | b008805b-de7a-4620-b1cd-9492783127c8 ==============================
+[0m00:00:03.321045 [info ] [MainThread]: Running with dbt=1.7.0
+[0m00:00:03.321296 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'version_check': 'True', 'log_path': '/Users/jaanudb/agentic-governance-starter/dbt/logs', 'profiles_dir': '/Users/jaanudb/agentic-governance-starter/dbt', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'introspect': 'True', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m00:00:03.321539 [info ] [MainThread]: dbt version: 1.7.0
+[0m00:00:03.321647 [info ] [MainThread]: python version: 3.13.11
+[0m00:00:03.321740 [info ] [MainThread]: python path: /Users/jaanudb/agentic-governance-starter/.venv/bin/python
+[0m00:00:03.321831 [info ] [MainThread]: os info: macOS-15.6.1-arm64-arm-64bit-Mach-O
+[0m00:00:03.382496 [info ] [MainThread]: Using profiles dir at /Users/jaanudb/agentic-governance-starter/dbt
+[0m00:00:03.382680 [info ] [MainThread]: Using profiles.yml file at /Users/jaanudb/agentic-governance-starter/dbt/profiles.yml
+[0m00:00:03.382796 [info ] [MainThread]: Using dbt_project.yml file at /Users/jaanudb/agentic-governance-starter/dbt/dbt_project.yml
+[0m00:00:03.383141 [info ] [MainThread]: adapter type: postgres
+[0m00:00:03.383287 [info ] [MainThread]: adapter version: 1.7.0
+[0m00:00:03.423123 [info ] [MainThread]: Configuration:
+[0m00:00:03.423277 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:00:03.423389 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m00:00:03.423490 [info ] [MainThread]: Required dependencies:
+[0m00:00:03.423630 [debug] [MainThread]: Executing "git --help"
+[0m00:00:03.443483 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:00:03.443871 [debug] [MainThread]: STDERR: "b''"
+[0m00:00:03.444017 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:00:03.444144 [info ] [MainThread]: Connection:
+[0m00:00:03.444271 [info ] [MainThread]:   host: localhost
+[0m00:00:03.444365 [info ] [MainThread]:   port: 5432
+[0m00:00:03.444454 [info ] [MainThread]:   user: your_user
+[0m00:00:03.444539 [info ] [MainThread]:   database: agentbank
+[0m00:00:03.444625 [info ] [MainThread]:   schema: telemetry
+[0m00:00:03.444711 [info ] [MainThread]:   connect_timeout: 10
+[0m00:00:03.444797 [info ] [MainThread]:   role: None
+[0m00:00:03.444883 [info ] [MainThread]:   search_path: None
+[0m00:00:03.444965 [info ] [MainThread]:   keepalives_idle: 0
+[0m00:00:03.445051 [info ] [MainThread]:   sslmode: None
+[0m00:00:03.445132 [info ] [MainThread]:   sslcert: None
+[0m00:00:03.445214 [info ] [MainThread]:   sslkey: None
+[0m00:00:03.445294 [info ] [MainThread]:   sslrootcert: None
+[0m00:00:03.445376 [info ] [MainThread]:   application_name: dbt
+[0m00:00:03.445458 [info ] [MainThread]:   retries: 1
+[0m00:00:03.445661 [info ] [MainThread]: Registered adapter: postgres=1.7.0
+[0m00:00:03.452585 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m00:00:03.453745 [debug] [MainThread]: Using postgres connection "debug"
+[0m00:00:03.453867 [debug] [MainThread]: On debug: select 1 as id
+[0m00:00:03.453984 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:00:03.492448 [debug] [MainThread]: SQL status: SELECT 1 in 0.0 seconds
+[0m00:00:03.493077 [debug] [MainThread]: On debug: Close
+[0m00:00:03.493227 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m00:00:03.493348 [info ] [MainThread]: [32mAll checks passed![0m
+[0m00:00:03.495526 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.2077645, "process_user_time": 1.176118, "process_kernel_time": 0.119516, "process_mem_max_rss": "138477568", "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m00:00:03.495725 [debug] [MainThread]: Command `dbt debug` succeeded at 00:00:03.495674 after 0.21 seconds
+[0m00:00:03.495866 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:00:03.496036 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x102e3e190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10835a0f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108323240>]}
+[0m00:00:03.496252 [debug] [MainThread]: Flushing usage events
+[0m00:00:38.653059 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10647b8c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10804b9d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10804bc50>]}
+
+
+============================== 00:00:38.655347 | 7187e16b-f02f-4353-aeaf-d306084457cb ==============================
+[0m00:00:38.655347 [info ] [MainThread]: Running with dbt=1.7.0
+[0m00:00:38.655605 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'profiles_dir': '/Users/jaanudb/agentic-governance-starter/dbt', 'log_path': '/Users/jaanudb/agentic-governance-starter/dbt/logs', 'version_check': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'invocation_command': 'dbt run', 'introspect': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m00:00:38.795351 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7187e16b-f02f-4353-aeaf-d306084457cb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1080f2d70>]}
+[0m00:00:38.845620 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7187e16b-f02f-4353-aeaf-d306084457cb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1087cb130>]}
+[0m00:00:38.846178 [info ] [MainThread]: Registered adapter: postgres=1.7.0
+[0m00:00:38.855197 [debug] [MainThread]: checksum: 8434eacd4ffdf0ca3ab22bf0e2d55b45306c9599613e842b959405abc489e606, vars: {}, profile: , target: , version: 1.7.0
+[0m00:00:38.855540 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m00:00:38.855693 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '7187e16b-f02f-4353-aeaf-d306084457cb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108e88050>]}
+[0m00:00:39.151751 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.agentbank_telemetry.telemetry_base' (models/telemetry_base.sql) depends on a source named 'agentbank.raw_logs' which was not found
+[0m00:00:39.153856 [debug] [MainThread]: Resource report: {"command_name": "run", "command_wall_clock_time": 0.5315129, "process_user_time": 1.501724, "process_kernel_time": 0.116814, "process_mem_max_rss": "140656640", "command_success": false, "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m00:00:39.154068 [debug] [MainThread]: Command `dbt run` failed at 00:00:39.154016 after 0.53 seconds
+[0m00:00:39.154233 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109110500>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1091105f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107edfcb0>]}
+[0m00:00:39.154363 [debug] [MainThread]: Flushing usage events
+[0m00:08:31.108555 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10880f8c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a3e39d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a3e3c50>]}
+
+
+============================== 00:08:31.110868 | 94e3eb22-50ab-45a4-b284-f0ca43860e07 ==============================
+[0m00:08:31.110868 [info ] [MainThread]: Running with dbt=1.7.0
+[0m00:08:31.111123 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/Users/jaanudb/agentic-governance-starter/dbt', 'version_check': 'True', 'warn_error': 'None', 'log_path': '/Users/jaanudb/agentic-governance-starter/dbt/logs', 'debug': 'False', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'introspect': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'invocation_command': 'dbt run', 'send_anonymous_usage_stats': 'True'}
+[0m00:08:31.215006 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '94e3eb22-50ab-45a4-b284-f0ca43860e07', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a486d70>]}
+[0m00:08:31.264333 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '94e3eb22-50ab-45a4-b284-f0ca43860e07', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ab5f130>]}
+[0m00:08:31.264895 [info ] [MainThread]: Registered adapter: postgres=1.7.0
+[0m00:08:31.274202 [debug] [MainThread]: checksum: 8434eacd4ffdf0ca3ab22bf0e2d55b45306c9599613e842b959405abc489e606, vars: {}, profile: , target: , version: 1.7.0
+[0m00:08:31.274562 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m00:08:31.274713 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '94e3eb22-50ab-45a4-b284-f0ca43860e07', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b21c050>]}
+[0m00:08:31.647776 [error] [MainThread]: Encountered an error:
+Compilation Error
+  dbt found two sources with the name "agentbank_raw_logs".
+  
+  Since these resources have the same name, dbt will be unable to find the correct resource
+  when looking for source("agentbank", "raw_logs").
+  
+  To fix this, change the name of one of these resources:
+  - source.agentbank_telemetry.agentbank.raw_logs (models/.ipynb_checkpoints/sources-checkpoint.yml)
+  - source.agentbank_telemetry.agentbank.raw_logs (models/sources.yml)
+[0m00:08:31.650099 [debug] [MainThread]: Resource report: {"command_name": "run", "command_wall_clock_time": 0.5734979, "process_user_time": 1.578966, "process_kernel_time": 0.124924, "process_mem_max_rss": "143179776", "command_success": false, "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m00:08:31.650298 [debug] [MainThread]: Command `dbt run` failed at 00:08:31.650250 after 0.57 seconds
+[0m00:08:31.650448 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b273b60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c52c140>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a277cb0>]}
+[0m00:08:31.650579 [debug] [MainThread]: Flushing usage events
+[0m00:09:12.084053 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106a578c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1126e79d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1126e7c50>]}
+
+
+============================== 00:09:12.086328 | c0830f3a-22be-4a0d-a26d-d0c7a7c1b9ca ==============================
+[0m00:09:12.086328 [info ] [MainThread]: Running with dbt=1.7.0
+[0m00:09:12.086574 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'version_check': 'True', 'log_path': '/Users/jaanudb/agentic-governance-starter/dbt/logs', 'debug': 'False', 'profiles_dir': '/Users/jaanudb/agentic-governance-starter/dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt run', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m00:09:12.189064 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c0830f3a-22be-4a0d-a26d-d0c7a7c1b9ca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11278ed70>]}
+[0m00:09:12.238551 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c0830f3a-22be-4a0d-a26d-d0c7a7c1b9ca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112db7130>]}
+[0m00:09:12.239111 [info ] [MainThread]: Registered adapter: postgres=1.7.0
+[0m00:09:12.247884 [debug] [MainThread]: checksum: 8434eacd4ffdf0ca3ab22bf0e2d55b45306c9599613e842b959405abc489e606, vars: {}, profile: , target: , version: 1.7.0
+[0m00:09:12.248190 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m00:09:12.248343 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'c0830f3a-22be-4a0d-a26d-d0c7a7c1b9ca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11347c050>]}
+[0m00:09:12.628178 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c0830f3a-22be-4a0d-a26d-d0c7a7c1b9ca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11364fd40>]}
+[0m00:09:12.631534 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c0830f3a-22be-4a0d-a26d-d0c7a7c1b9ca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11407c9f0>]}
+[0m00:09:12.631710 [info ] [MainThread]: Found 2 models, 1 source, 0 exposures, 0 metrics, 401 macros, 0 groups, 0 semantic models
+[0m00:09:12.631840 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c0830f3a-22be-4a0d-a26d-d0c7a7c1b9ca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1136cbba0>]}
+[0m00:09:12.632514 [info ] [MainThread]: 
+[0m00:09:12.632777 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m00:09:12.633164 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agentbank'
+[0m00:09:12.636518 [debug] [ThreadPool]: Using postgres connection "list_agentbank"
+[0m00:09:12.636649 [debug] [ThreadPool]: On list_agentbank: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "connection_name": "list_agentbank"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m00:09:12.636757 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m00:09:12.665555 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.0 seconds
+[0m00:09:12.666110 [debug] [ThreadPool]: On list_agentbank: Close
+[0m00:09:12.666643 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_agentbank, now list_agentbank_telemetry)
+[0m00:09:12.668610 [debug] [ThreadPool]: Using postgres connection "list_agentbank_telemetry"
+[0m00:09:12.668720 [debug] [ThreadPool]: On list_agentbank_telemetry: BEGIN
+[0m00:09:12.668812 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m00:09:12.675828 [debug] [ThreadPool]: SQL status: BEGIN in 0.0 seconds
+[0m00:09:12.675928 [debug] [ThreadPool]: Using postgres connection "list_agentbank_telemetry"
+[0m00:09:12.676035 [debug] [ThreadPool]: On list_agentbank_telemetry: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "connection_name": "list_agentbank_telemetry"} */
+select
+      'agentbank' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'telemetry'
+    union all
+    select
+      'agentbank' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'telemetry'
+    union all
+    select
+      'agentbank' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'telemetry'
+  
+[0m00:09:12.679911 [debug] [ThreadPool]: SQL status: SELECT 1 in 0.0 seconds
+[0m00:09:12.680568 [debug] [ThreadPool]: On list_agentbank_telemetry: ROLLBACK
+[0m00:09:12.680978 [debug] [ThreadPool]: On list_agentbank_telemetry: Close
+[0m00:09:12.682380 [debug] [MainThread]: Using postgres connection "master"
+[0m00:09:12.682484 [debug] [MainThread]: On master: BEGIN
+[0m00:09:12.682573 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:09:12.688849 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m00:09:12.688959 [debug] [MainThread]: Using postgres connection "master"
+[0m00:09:12.689110 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m00:09:12.692788 [debug] [MainThread]: SQL status: SELECT 0 in 0.0 seconds
+[0m00:09:12.693191 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c0830f3a-22be-4a0d-a26d-d0c7a7c1b9ca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114237c50>]}
+[0m00:09:12.693341 [debug] [MainThread]: On master: ROLLBACK
+[0m00:09:12.693932 [debug] [MainThread]: Using postgres connection "master"
+[0m00:09:12.694026 [debug] [MainThread]: On master: BEGIN
+[0m00:09:12.694741 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m00:09:12.694836 [debug] [MainThread]: On master: COMMIT
+[0m00:09:12.694926 [debug] [MainThread]: Using postgres connection "master"
+[0m00:09:12.695015 [debug] [MainThread]: On master: COMMIT
+[0m00:09:12.695384 [debug] [MainThread]: SQL status: COMMIT in 0.0 seconds
+[0m00:09:12.695478 [debug] [MainThread]: On master: Close
+[0m00:09:12.695695 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m00:09:12.695807 [info ] [MainThread]: 
+[0m00:09:12.697152 [debug] [Thread-1 (]: Began running node model.agentbank_telemetry.telemetry_base
+[0m00:09:12.697322 [info ] [Thread-1 (]: 1 of 2 START sql view model telemetry.telemetry_base ........................... [RUN]
+[0m00:09:12.697560 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_agentbank_telemetry, now model.agentbank_telemetry.telemetry_base)
+[0m00:09:12.697683 [debug] [Thread-1 (]: Began compiling node model.agentbank_telemetry.telemetry_base
+[0m00:09:12.700234 [debug] [Thread-1 (]: Writing injected SQL for node "model.agentbank_telemetry.telemetry_base"
+[0m00:09:12.700616 [debug] [Thread-1 (]: Timing info for model.agentbank_telemetry.telemetry_base (compile): 00:09:12.697762 => 00:09:12.700528
+[0m00:09:12.700742 [debug] [Thread-1 (]: Began executing node model.agentbank_telemetry.telemetry_base
+[0m00:09:12.712817 [debug] [Thread-1 (]: Writing runtime sql for node "model.agentbank_telemetry.telemetry_base"
+[0m00:09:12.713159 [debug] [Thread-1 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base"
+[0m00:09:12.713282 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: BEGIN
+[0m00:09:12.713392 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:09:12.721002 [debug] [Thread-1 (]: SQL status: BEGIN in 0.0 seconds
+[0m00:09:12.721122 [debug] [Thread-1 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base"
+[0m00:09:12.721244 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base"} */
+
+  create view "agentbank"."telemetry"."telemetry_base__dbt_tmp"
+    
+    
+  as (
+    -- models/telemetry_base.sql
+-- Transform raw JSON logs into a structured telemetry table
+
+with raw as (
+    select
+        json_extract_scalar(value, '$.session_id') as session_id,
+        json_extract_scalar(value, '$.timestamp') as event_ts,
+        json_extract_scalar(value, '$.tool_name') as tool_name,
+        cast(json_extract_scalar(value, '$.tokens_used') as int) as tokens_used,
+        cast(json_extract_scalar(value, '$.success') as boolean) as success_flag,
+        cast(json_extract_scalar(value, '$.latency_ms') as int) as latency_ms
+    from "agentbank"."telemetry"."raw_logs"
+)
+
+select
+    session_id,
+    event_ts,
+    tool_name,
+    tokens_used,
+    success_flag,
+    latency_ms
+from raw;
+  );
+[0m00:09:12.721866 [debug] [Thread-1 (]: Postgres adapter: Postgres error: syntax error at or near ";"
+LINE 28: from raw;
+                 ^
+
+[0m00:09:12.721974 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: ROLLBACK
+[0m00:09:12.722408 [debug] [Thread-1 (]: Timing info for model.agentbank_telemetry.telemetry_base (execute): 00:09:12.700814 => 00:09:12.722337
+[0m00:09:12.722517 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: Close
+[0m00:09:12.727163 [debug] [Thread-1 (]: Database Error in model telemetry_base (models/telemetry_base.sql)
+  syntax error at or near ";"
+  LINE 28: from raw;
+                   ^
+  compiled Code at target/run/agentbank_telemetry/models/telemetry_base.sql
+[0m00:09:12.727326 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c0830f3a-22be-4a0d-a26d-d0c7a7c1b9ca', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1136926d0>]}
+[0m00:09:12.727524 [error] [Thread-1 (]: 1 of 2 ERROR creating sql view model telemetry.telemetry_base .................. [[31mERROR[0m in 0.03s]
+[0m00:09:12.727727 [debug] [Thread-1 (]: Finished running node model.agentbank_telemetry.telemetry_base
+[0m00:09:12.728192 [debug] [Thread-2 (]: Began running node model.agentbank_telemetry.reasoning_efficiency
+[0m00:09:12.728365 [info ] [Thread-2 (]: 2 of 2 SKIP relation telemetry.reasoning_efficiency ............................ [[33mSKIP[0m]
+[0m00:09:12.728552 [debug] [Thread-2 (]: Finished running node model.agentbank_telemetry.reasoning_efficiency
+[0m00:09:12.729050 [debug] [MainThread]: Using postgres connection "master"
+[0m00:09:12.729148 [debug] [MainThread]: On master: BEGIN
+[0m00:09:12.729235 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m00:09:12.736153 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m00:09:12.736253 [debug] [MainThread]: On master: COMMIT
+[0m00:09:12.736341 [debug] [MainThread]: Using postgres connection "master"
+[0m00:09:12.736425 [debug] [MainThread]: On master: COMMIT
+[0m00:09:12.736801 [debug] [MainThread]: SQL status: COMMIT in 0.0 seconds
+[0m00:09:12.736889 [debug] [MainThread]: On master: Close
+[0m00:09:12.737081 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m00:09:12.737170 [debug] [MainThread]: Connection 'model.agentbank_telemetry.telemetry_base' was properly closed.
+[0m00:09:12.737271 [info ] [MainThread]: 
+[0m00:09:12.737373 [info ] [MainThread]: Finished running 2 view models in 0 hours 0 minutes and 0.10 seconds (0.10s).
+[0m00:09:12.737585 [debug] [MainThread]: Command end result
+[0m00:09:12.739908 [info ] [MainThread]: 
+[0m00:09:12.740027 [info ] [MainThread]: [31mCompleted with 1 error and 0 warnings:[0m
+[0m00:09:12.740123 [info ] [MainThread]: 
+[0m00:09:12.740218 [error] [MainThread]:   Database Error in model telemetry_base (models/telemetry_base.sql)
+  syntax error at or near ";"
+  LINE 28: from raw;
+                   ^
+  compiled Code at target/run/agentbank_telemetry/models/telemetry_base.sql
+[0m00:09:12.740314 [info ] [MainThread]: 
+[0m00:09:12.740416 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=1 TOTAL=2
+[0m00:09:12.741738 [debug] [MainThread]: Resource report: {"command_name": "run", "command_wall_clock_time": 0.6874474, "process_user_time": 1.653186, "process_kernel_time": 0.122633, "process_mem_max_rss": "154877952", "command_success": false, "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m00:09:12.741889 [debug] [MainThread]: Command `dbt run` failed at 00:09:12.741848 after 0.69 seconds
+[0m00:09:12.742016 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x102e10a50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1140805f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1142470d0>]}
+[0m00:09:12.742136 [debug] [MainThread]: Flushing usage events
+[0m00:09:46.173081 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107aa78c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1096739d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109673c50>]}
+
+
+============================== 00:09:46.175314 | 289ae78d-bd16-4663-a814-b6da038a8221 ==============================
+[0m00:09:46.175314 [info ] [MainThread]: Running with dbt=1.7.0
+[0m00:09:46.175544 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/Users/jaanudb/agentic-governance-starter/dbt', 'version_check': 'True', 'warn_error': 'None', 'log_path': '/Users/jaanudb/agentic-governance-starter/dbt/logs', 'debug': 'False', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt run', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m00:09:46.277340 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '289ae78d-bd16-4663-a814-b6da038a8221', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10971ad70>]}
+[0m00:09:46.326808 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '289ae78d-bd16-4663-a814-b6da038a8221', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109def130>]}
+[0m00:09:46.327362 [info ] [MainThread]: Registered adapter: postgres=1.7.0
+[0m00:09:46.336308 [debug] [MainThread]: checksum: 8434eacd4ffdf0ca3ab22bf0e2d55b45306c9599613e842b959405abc489e606, vars: {}, profile: , target: , version: 1.7.0
+[0m00:09:46.352099 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 1 files changed.
+[0m00:09:46.352347 [debug] [MainThread]: Partial parsing: added file: agentbank_telemetry://models/.ipynb_checkpoints/telemetry_base-checkpoint.sql
+[0m00:09:46.352509 [debug] [MainThread]: Partial parsing: updated file: agentbank_telemetry://models/telemetry_base.sql
+[0m00:09:46.425671 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '289ae78d-bd16-4663-a814-b6da038a8221', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4c1f50>]}
+[0m00:09:46.428820 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '289ae78d-bd16-4663-a814-b6da038a8221', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4a2a80>]}
+[0m00:09:46.429003 [info ] [MainThread]: Found 3 models, 1 source, 0 exposures, 0 metrics, 401 macros, 0 groups, 0 semantic models
+[0m00:09:46.429137 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '289ae78d-bd16-4663-a814-b6da038a8221', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a712eb0>]}
+[0m00:09:46.429881 [info ] [MainThread]: 
+[0m00:09:46.430154 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m00:09:46.430554 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agentbank'
+[0m00:09:46.433765 [debug] [ThreadPool]: Using postgres connection "list_agentbank"
+[0m00:09:46.433891 [debug] [ThreadPool]: On list_agentbank: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "connection_name": "list_agentbank"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m00:09:46.433998 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m00:09:46.462287 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.0 seconds
+[0m00:09:46.462896 [debug] [ThreadPool]: On list_agentbank: Close
+[0m00:09:46.463479 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_agentbank, now list_agentbank_telemetry)
+[0m00:09:46.465430 [debug] [ThreadPool]: Using postgres connection "list_agentbank_telemetry"
+[0m00:09:46.465542 [debug] [ThreadPool]: On list_agentbank_telemetry: BEGIN
+[0m00:09:46.465633 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m00:09:46.472342 [debug] [ThreadPool]: SQL status: BEGIN in 0.0 seconds
+[0m00:09:46.472455 [debug] [ThreadPool]: Using postgres connection "list_agentbank_telemetry"
+[0m00:09:46.472568 [debug] [ThreadPool]: On list_agentbank_telemetry: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "connection_name": "list_agentbank_telemetry"} */
+select
+      'agentbank' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'telemetry'
+    union all
+    select
+      'agentbank' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'telemetry'
+    union all
+    select
+      'agentbank' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'telemetry'
+  
+[0m00:09:46.475354 [debug] [ThreadPool]: SQL status: SELECT 1 in 0.0 seconds
+[0m00:09:46.476037 [debug] [ThreadPool]: On list_agentbank_telemetry: ROLLBACK
+[0m00:09:46.476561 [debug] [ThreadPool]: On list_agentbank_telemetry: Close
+[0m00:09:46.477979 [debug] [MainThread]: Using postgres connection "master"
+[0m00:09:46.478083 [debug] [MainThread]: On master: BEGIN
+[0m00:09:46.478171 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:09:46.484836 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m00:09:46.484937 [debug] [MainThread]: Using postgres connection "master"
+[0m00:09:46.485087 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m00:09:46.488582 [debug] [MainThread]: SQL status: SELECT 0 in 0.0 seconds
+[0m00:09:46.488951 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '289ae78d-bd16-4663-a814-b6da038a8221', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a746c30>]}
+[0m00:09:46.489101 [debug] [MainThread]: On master: ROLLBACK
+[0m00:09:46.489531 [debug] [MainThread]: Using postgres connection "master"
+[0m00:09:46.489622 [debug] [MainThread]: On master: BEGIN
+[0m00:09:46.490314 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m00:09:46.490404 [debug] [MainThread]: On master: COMMIT
+[0m00:09:46.490491 [debug] [MainThread]: Using postgres connection "master"
+[0m00:09:46.490578 [debug] [MainThread]: On master: COMMIT
+[0m00:09:46.490972 [debug] [MainThread]: SQL status: COMMIT in 0.0 seconds
+[0m00:09:46.491063 [debug] [MainThread]: On master: Close
+[0m00:09:46.491281 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m00:09:46.491392 [info ] [MainThread]: 
+[0m00:09:46.492466 [debug] [Thread-1 (]: Began running node model.agentbank_telemetry.telemetry_base
+[0m00:09:46.492629 [debug] [Thread-2 (]: Began running node model.agentbank_telemetry.telemetry_base-checkpoint
+[0m00:09:46.492805 [info ] [Thread-1 (]: 1 of 3 START sql view model telemetry.telemetry_base ........................... [RUN]
+[0m00:09:46.492967 [info ] [Thread-2 (]: 2 of 3 START sql view model telemetry.telemetry_base-checkpoint ................ [RUN]
+[0m00:09:46.493206 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_agentbank_telemetry, now model.agentbank_telemetry.telemetry_base)
+[0m00:09:46.493440 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.agentbank_telemetry.telemetry_base-checkpoint'
+[0m00:09:46.493564 [debug] [Thread-1 (]: Began compiling node model.agentbank_telemetry.telemetry_base
+[0m00:09:46.493682 [debug] [Thread-2 (]: Began compiling node model.agentbank_telemetry.telemetry_base-checkpoint
+[0m00:09:46.496183 [debug] [Thread-1 (]: Writing injected SQL for node "model.agentbank_telemetry.telemetry_base"
+[0m00:09:46.498591 [debug] [Thread-2 (]: Writing injected SQL for node "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:09:46.498884 [debug] [Thread-1 (]: Timing info for model.agentbank_telemetry.telemetry_base (compile): 00:09:46.493757 => 00:09:46.498794
+[0m00:09:46.499013 [debug] [Thread-1 (]: Began executing node model.agentbank_telemetry.telemetry_base
+[0m00:09:46.511175 [debug] [Thread-1 (]: Writing runtime sql for node "model.agentbank_telemetry.telemetry_base"
+[0m00:09:46.511363 [debug] [Thread-2 (]: Timing info for model.agentbank_telemetry.telemetry_base-checkpoint (compile): 00:09:46.496266 => 00:09:46.511272
+[0m00:09:46.511512 [debug] [Thread-2 (]: Began executing node model.agentbank_telemetry.telemetry_base-checkpoint
+[0m00:09:46.512706 [debug] [Thread-2 (]: Writing runtime sql for node "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:09:46.512902 [debug] [Thread-1 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base"
+[0m00:09:46.513038 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: BEGIN
+[0m00:09:46.513158 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:09:46.513352 [debug] [Thread-2 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:09:46.513475 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: BEGIN
+[0m00:09:46.513590 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m00:09:46.522378 [debug] [Thread-1 (]: SQL status: BEGIN in 0.0 seconds
+[0m00:09:46.522501 [debug] [Thread-2 (]: SQL status: BEGIN in 0.0 seconds
+[0m00:09:46.522611 [debug] [Thread-1 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base"
+[0m00:09:46.522724 [debug] [Thread-2 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:09:46.522846 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base"} */
+
+  create view "agentbank"."telemetry"."telemetry_base__dbt_tmp"
+    
+    
+  as (
+    with raw as (
+    select
+        (value->>'session_id') as session_id,
+        (value->>'timestamp')::timestamp as timestamp,
+        (value->>'tool_name') as tool_name,
+        (value->>'tokens_used')::int as tokens_used,
+        (value->>'success')::boolean as success,
+        (value->>'latency_ms')::int as latency_ms
+    from "agentbank"."telemetry"."raw_logs"
+)
+
+select *
+from raw
+  );
+[0m00:09:46.522987 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base-checkpoint"} */
+
+  create view "agentbank"."telemetry"."telemetry_base-checkpoint__dbt_tmp"
+    
+    
+  as (
+    with raw as (
+    select
+        (value->>'session_id') as session_id,
+        (value->>'timestamp')::timestamp as timestamp,
+        (value->>'tool_name') as tool_name,
+        (value->>'tokens_used')::int as tokens_used,
+        (value->>'success')::boolean as success,
+        (value->>'latency_ms')::int as latency_ms
+    from "agentbank"."telemetry"."raw_logs"
+)
+
+select *
+from raw
+  );
+[0m00:09:46.525822 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.0 seconds
+[0m00:09:46.527718 [debug] [Thread-1 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base"
+[0m00:09:46.527840 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.0 seconds
+[0m00:09:46.527965 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base"} */
+alter table "agentbank"."telemetry"."telemetry_base__dbt_tmp" rename to "telemetry_base"
+[0m00:09:46.529008 [debug] [Thread-2 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:09:46.529153 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base-checkpoint"} */
+alter table "agentbank"."telemetry"."telemetry_base-checkpoint__dbt_tmp" rename to "telemetry_base-checkpoint"
+[0m00:09:46.529798 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m00:09:46.529910 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m00:09:46.534736 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: COMMIT
+[0m00:09:46.535292 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: COMMIT
+[0m00:09:46.535418 [debug] [Thread-1 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base"
+[0m00:09:46.535535 [debug] [Thread-2 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:09:46.535654 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: COMMIT
+[0m00:09:46.535768 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: COMMIT
+[0m00:09:46.537269 [debug] [Thread-2 (]: SQL status: COMMIT in 0.0 seconds
+[0m00:09:46.539224 [debug] [Thread-2 (]: Applying DROP to: "agentbank"."telemetry"."telemetry_base-checkpoint__dbt_backup"
+[0m00:09:46.539343 [debug] [Thread-1 (]: SQL status: COMMIT in 0.0 seconds
+[0m00:09:46.540917 [debug] [Thread-2 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:09:46.541784 [debug] [Thread-1 (]: Applying DROP to: "agentbank"."telemetry"."telemetry_base__dbt_backup"
+[0m00:09:46.541909 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base-checkpoint"} */
+drop view if exists "agentbank"."telemetry"."telemetry_base-checkpoint__dbt_backup" cascade
+[0m00:09:46.542168 [debug] [Thread-1 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base"
+[0m00:09:46.542308 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base"} */
+drop view if exists "agentbank"."telemetry"."telemetry_base__dbt_backup" cascade
+[0m00:09:46.542769 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.0 seconds
+[0m00:09:46.542880 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.0 seconds
+[0m00:09:46.543352 [debug] [Thread-2 (]: Timing info for model.agentbank_telemetry.telemetry_base-checkpoint (execute): 00:09:46.511591 => 00:09:46.543282
+[0m00:09:46.543784 [debug] [Thread-1 (]: Timing info for model.agentbank_telemetry.telemetry_base (execute): 00:09:46.499097 => 00:09:46.543718
+[0m00:09:46.543911 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: Close
+[0m00:09:46.544023 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: Close
+[0m00:09:46.544269 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '289ae78d-bd16-4663-a814-b6da038a8221', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a6fe510>]}
+[0m00:09:46.544702 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '289ae78d-bd16-4663-a814-b6da038a8221', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4f1bd0>]}
+[0m00:09:46.544491 [info ] [Thread-2 (]: 2 of 3 OK created sql view model telemetry.telemetry_base-checkpoint ........... [[32mCREATE VIEW[0m in 0.05s]
+[0m00:09:46.544922 [info ] [Thread-1 (]: 1 of 3 OK created sql view model telemetry.telemetry_base ...................... [[32mCREATE VIEW[0m in 0.05s]
+[0m00:09:46.545120 [debug] [Thread-2 (]: Finished running node model.agentbank_telemetry.telemetry_base-checkpoint
+[0m00:09:46.545285 [debug] [Thread-1 (]: Finished running node model.agentbank_telemetry.telemetry_base
+[0m00:09:46.545581 [debug] [Thread-3 (]: Began running node model.agentbank_telemetry.reasoning_efficiency
+[0m00:09:46.545796 [info ] [Thread-3 (]: 3 of 3 START sql view model telemetry.reasoning_efficiency ..................... [RUN]
+[0m00:09:46.546050 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.agentbank_telemetry.reasoning_efficiency'
+[0m00:09:46.546159 [debug] [Thread-3 (]: Began compiling node model.agentbank_telemetry.reasoning_efficiency
+[0m00:09:46.546951 [debug] [Thread-3 (]: Writing injected SQL for node "model.agentbank_telemetry.reasoning_efficiency"
+[0m00:09:46.547184 [debug] [Thread-3 (]: Timing info for model.agentbank_telemetry.reasoning_efficiency (compile): 00:09:46.546226 => 00:09:46.547117
+[0m00:09:46.547290 [debug] [Thread-3 (]: Began executing node model.agentbank_telemetry.reasoning_efficiency
+[0m00:09:46.548434 [debug] [Thread-3 (]: Writing runtime sql for node "model.agentbank_telemetry.reasoning_efficiency"
+[0m00:09:46.548640 [debug] [Thread-3 (]: Using postgres connection "model.agentbank_telemetry.reasoning_efficiency"
+[0m00:09:46.548753 [debug] [Thread-3 (]: On model.agentbank_telemetry.reasoning_efficiency: BEGIN
+[0m00:09:46.548861 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m00:09:46.557067 [debug] [Thread-3 (]: SQL status: BEGIN in 0.0 seconds
+[0m00:09:46.557201 [debug] [Thread-3 (]: Using postgres connection "model.agentbank_telemetry.reasoning_efficiency"
+[0m00:09:46.557328 [debug] [Thread-3 (]: On model.agentbank_telemetry.reasoning_efficiency: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.reasoning_efficiency"} */
+
+  create view "agentbank"."telemetry"."reasoning_efficiency__dbt_tmp"
+    
+    
+  as (
+    -- models/reasoning_efficiency.sql
+-- Computes Tokens-per-Success and Average Tool-Call Latency
+-- from the flattened telemetry_base model.
+
+with base as (
+    select
+        session_id,
+        tool_name,
+        tokens_used,
+        success_flag,
+        latency_ms
+    from "agentbank"."telemetry"."telemetry_base"
+),
+
+agg as (
+    select
+        session_id,
+        tool_name,
+        sum(tokens_used) as total_tokens,
+        sum(case when success_flag then 1 else 0 end) as success_count,
+        avg(latency_ms) as avg_latency_ms
+    from base
+    group by session_id, tool_name
+)
+
+select
+    session_id,
+    tool_name,
+    total_tokens,
+    success_count,
+    case 
+        when success_count = 0 then null
+        else total_tokens / success_count
+    end as tokens_per_success,
+    avg_latency_ms
+from agg;
+  );
+[0m00:09:46.557986 [debug] [Thread-3 (]: Postgres adapter: Postgres error: syntax error at or near ";"
+LINE 42: from agg;
+                 ^
+
+[0m00:09:46.558099 [debug] [Thread-3 (]: On model.agentbank_telemetry.reasoning_efficiency: ROLLBACK
+[0m00:09:46.558497 [debug] [Thread-3 (]: Timing info for model.agentbank_telemetry.reasoning_efficiency (execute): 00:09:46.547351 => 00:09:46.558429
+[0m00:09:46.558607 [debug] [Thread-3 (]: On model.agentbank_telemetry.reasoning_efficiency: Close
+[0m00:09:46.563001 [debug] [Thread-3 (]: Database Error in model reasoning_efficiency (models/reasoning_efficiency.sql)
+  syntax error at or near ";"
+  LINE 42: from agg;
+                   ^
+  compiled Code at target/run/agentbank_telemetry/models/reasoning_efficiency.sql
+[0m00:09:46.563146 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '289ae78d-bd16-4663-a814-b6da038a8221', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a84c370>]}
+[0m00:09:46.563327 [error] [Thread-3 (]: 3 of 3 ERROR creating sql view model telemetry.reasoning_efficiency ............ [[31mERROR[0m in 0.02s]
+[0m00:09:46.563514 [debug] [Thread-3 (]: Finished running node model.agentbank_telemetry.reasoning_efficiency
+[0m00:09:46.564285 [debug] [MainThread]: Using postgres connection "master"
+[0m00:09:46.564415 [debug] [MainThread]: On master: BEGIN
+[0m00:09:46.564509 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m00:09:46.572428 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m00:09:46.572531 [debug] [MainThread]: On master: COMMIT
+[0m00:09:46.572617 [debug] [MainThread]: Using postgres connection "master"
+[0m00:09:46.572701 [debug] [MainThread]: On master: COMMIT
+[0m00:09:46.573115 [debug] [MainThread]: SQL status: COMMIT in 0.0 seconds
+[0m00:09:46.573204 [debug] [MainThread]: On master: Close
+[0m00:09:46.573394 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m00:09:46.573481 [debug] [MainThread]: Connection 'model.agentbank_telemetry.telemetry_base' was properly closed.
+[0m00:09:46.573562 [debug] [MainThread]: Connection 'model.agentbank_telemetry.telemetry_base-checkpoint' was properly closed.
+[0m00:09:46.573641 [debug] [MainThread]: Connection 'model.agentbank_telemetry.reasoning_efficiency' was properly closed.
+[0m00:09:46.573743 [info ] [MainThread]: 
+[0m00:09:46.573845 [info ] [MainThread]: Finished running 3 view models in 0 hours 0 minutes and 0.14 seconds (0.14s).
+[0m00:09:46.574127 [debug] [MainThread]: Command end result
+[0m00:09:46.576601 [info ] [MainThread]: 
+[0m00:09:46.576726 [info ] [MainThread]: [31mCompleted with 1 error and 0 warnings:[0m
+[0m00:09:46.576818 [info ] [MainThread]: 
+[0m00:09:46.576913 [error] [MainThread]:   Database Error in model reasoning_efficiency (models/reasoning_efficiency.sql)
+  syntax error at or near ";"
+  LINE 42: from agg;
+                   ^
+  compiled Code at target/run/agentbank_telemetry/models/reasoning_efficiency.sql
+[0m00:09:46.577007 [info ] [MainThread]: 
+[0m00:09:46.577111 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=1 SKIP=0 TOTAL=3
+[0m00:09:46.578437 [debug] [MainThread]: Resource report: {"command_name": "run", "command_wall_clock_time": 0.4365593, "process_user_time": 1.38287, "process_kernel_time": 0.115358, "process_mem_max_rss": "149995520", "command_success": false, "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m00:09:46.578592 [debug] [MainThread]: Command `dbt run` failed at 00:09:46.578554 after 0.44 seconds
+[0m00:09:46.578725 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a7cf3d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a7cead0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1096c2d60>]}
+[0m00:09:46.578839 [debug] [MainThread]: Flushing usage events
+[0m00:10:20.966288 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10649b8c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10806b9d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10806bc50>]}
+
+
+============================== 00:10:20.968527 | b279a130-2bad-43da-add5-20ad20553149 ==============================
+[0m00:10:20.968527 [info ] [MainThread]: Running with dbt=1.7.0
+[0m00:10:20.968752 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/Users/jaanudb/agentic-governance-starter/dbt', 'version_check': 'True', 'fail_fast': 'False', 'log_path': '/Users/jaanudb/agentic-governance-starter/dbt/logs', 'warn_error': 'None', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'invocation_command': 'dbt run', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m00:10:21.070833 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b279a130-2bad-43da-add5-20ad20553149', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10810ed70>]}
+[0m00:10:21.120589 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b279a130-2bad-43da-add5-20ad20553149', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1087e3130>]}
+[0m00:10:21.121029 [info ] [MainThread]: Registered adapter: postgres=1.7.0
+[0m00:10:21.129111 [debug] [MainThread]: checksum: 8434eacd4ffdf0ca3ab22bf0e2d55b45306c9599613e842b959405abc489e606, vars: {}, profile: , target: , version: 1.7.0
+[0m00:10:21.144618 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 1 files changed.
+[0m00:10:21.144847 [debug] [MainThread]: Partial parsing: added file: agentbank_telemetry://models/.ipynb_checkpoints/reasoning_efficiency-checkpoint.sql
+[0m00:10:21.144993 [debug] [MainThread]: Partial parsing: updated file: agentbank_telemetry://models/reasoning_efficiency.sql
+[0m00:10:21.217709 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b279a130-2bad-43da-add5-20ad20553149', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108eb9e50>]}
+[0m00:10:21.220938 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b279a130-2bad-43da-add5-20ad20553149', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108e96a80>]}
+[0m00:10:21.221108 [info ] [MainThread]: Found 4 models, 1 source, 0 exposures, 0 metrics, 401 macros, 0 groups, 0 semantic models
+[0m00:10:21.221239 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b279a130-2bad-43da-add5-20ad20553149', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109107310>]}
+[0m00:10:21.221980 [info ] [MainThread]: 
+[0m00:10:21.222254 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m00:10:21.222664 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agentbank'
+[0m00:10:21.225955 [debug] [ThreadPool]: Using postgres connection "list_agentbank"
+[0m00:10:21.226084 [debug] [ThreadPool]: On list_agentbank: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "connection_name": "list_agentbank"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m00:10:21.226195 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m00:10:21.250889 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.0 seconds
+[0m00:10:21.251482 [debug] [ThreadPool]: On list_agentbank: Close
+[0m00:10:21.252062 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_agentbank, now list_agentbank_telemetry)
+[0m00:10:21.254006 [debug] [ThreadPool]: Using postgres connection "list_agentbank_telemetry"
+[0m00:10:21.254115 [debug] [ThreadPool]: On list_agentbank_telemetry: BEGIN
+[0m00:10:21.254203 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m00:10:21.260776 [debug] [ThreadPool]: SQL status: BEGIN in 0.0 seconds
+[0m00:10:21.260873 [debug] [ThreadPool]: Using postgres connection "list_agentbank_telemetry"
+[0m00:10:21.260977 [debug] [ThreadPool]: On list_agentbank_telemetry: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "connection_name": "list_agentbank_telemetry"} */
+select
+      'agentbank' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'telemetry'
+    union all
+    select
+      'agentbank' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'telemetry'
+    union all
+    select
+      'agentbank' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'telemetry'
+  
+[0m00:10:21.263771 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.0 seconds
+[0m00:10:21.264458 [debug] [ThreadPool]: On list_agentbank_telemetry: ROLLBACK
+[0m00:10:21.264885 [debug] [ThreadPool]: On list_agentbank_telemetry: Close
+[0m00:10:21.266460 [debug] [MainThread]: Using postgres connection "master"
+[0m00:10:21.266565 [debug] [MainThread]: On master: BEGIN
+[0m00:10:21.266654 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:10:21.272970 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m00:10:21.273078 [debug] [MainThread]: Using postgres connection "master"
+[0m00:10:21.273221 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m00:10:21.277338 [debug] [MainThread]: SQL status: SELECT 2 in 0.0 seconds
+[0m00:10:21.277916 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b279a130-2bad-43da-add5-20ad20553149', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10913da50>]}
+[0m00:10:21.278067 [debug] [MainThread]: On master: ROLLBACK
+[0m00:10:21.278538 [debug] [MainThread]: Using postgres connection "master"
+[0m00:10:21.278630 [debug] [MainThread]: On master: BEGIN
+[0m00:10:21.279365 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m00:10:21.279457 [debug] [MainThread]: On master: COMMIT
+[0m00:10:21.279546 [debug] [MainThread]: Using postgres connection "master"
+[0m00:10:21.279630 [debug] [MainThread]: On master: COMMIT
+[0m00:10:21.280063 [debug] [MainThread]: SQL status: COMMIT in 0.0 seconds
+[0m00:10:21.280154 [debug] [MainThread]: On master: Close
+[0m00:10:21.280369 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m00:10:21.280484 [info ] [MainThread]: 
+[0m00:10:21.281563 [debug] [Thread-1 (]: Began running node model.agentbank_telemetry.telemetry_base
+[0m00:10:21.281718 [debug] [Thread-2 (]: Began running node model.agentbank_telemetry.telemetry_base-checkpoint
+[0m00:10:21.281895 [info ] [Thread-1 (]: 1 of 4 START sql view model telemetry.telemetry_base ........................... [RUN]
+[0m00:10:21.282134 [info ] [Thread-2 (]: 2 of 4 START sql view model telemetry.telemetry_base-checkpoint ................ [RUN]
+[0m00:10:21.282436 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_agentbank_telemetry, now model.agentbank_telemetry.telemetry_base)
+[0m00:10:21.282691 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.agentbank_telemetry.telemetry_base-checkpoint'
+[0m00:10:21.282830 [debug] [Thread-1 (]: Began compiling node model.agentbank_telemetry.telemetry_base
+[0m00:10:21.282954 [debug] [Thread-2 (]: Began compiling node model.agentbank_telemetry.telemetry_base-checkpoint
+[0m00:10:21.285475 [debug] [Thread-1 (]: Writing injected SQL for node "model.agentbank_telemetry.telemetry_base"
+[0m00:10:21.288004 [debug] [Thread-2 (]: Writing injected SQL for node "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:10:21.288333 [debug] [Thread-2 (]: Timing info for model.agentbank_telemetry.telemetry_base-checkpoint (compile): 00:10:21.285568 => 00:10:21.288235
+[0m00:10:21.288497 [debug] [Thread-1 (]: Timing info for model.agentbank_telemetry.telemetry_base (compile): 00:10:21.283034 => 00:10:21.288416
+[0m00:10:21.288630 [debug] [Thread-2 (]: Began executing node model.agentbank_telemetry.telemetry_base-checkpoint
+[0m00:10:21.288754 [debug] [Thread-1 (]: Began executing node model.agentbank_telemetry.telemetry_base
+[0m00:10:21.303562 [debug] [Thread-2 (]: Writing runtime sql for node "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:10:21.303836 [debug] [Thread-1 (]: Writing runtime sql for node "model.agentbank_telemetry.telemetry_base"
+[0m00:10:21.304132 [debug] [Thread-1 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base"
+[0m00:10:21.304269 [debug] [Thread-2 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:10:21.304396 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: BEGIN
+[0m00:10:21.304519 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: BEGIN
+[0m00:10:21.304629 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:10:21.304737 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m00:10:21.315312 [debug] [Thread-2 (]: SQL status: BEGIN in 0.0 seconds
+[0m00:10:21.315441 [debug] [Thread-1 (]: SQL status: BEGIN in 0.0 seconds
+[0m00:10:21.315557 [debug] [Thread-2 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:10:21.315670 [debug] [Thread-1 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base"
+[0m00:10:21.315798 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base-checkpoint"} */
+
+  create view "agentbank"."telemetry"."telemetry_base-checkpoint__dbt_tmp"
+    
+    
+  as (
+    with raw as (
+    select
+        (value->>'session_id') as session_id,
+        (value->>'timestamp')::timestamp as timestamp,
+        (value->>'tool_name') as tool_name,
+        (value->>'tokens_used')::int as tokens_used,
+        (value->>'success')::boolean as success,
+        (value->>'latency_ms')::int as latency_ms
+    from "agentbank"."telemetry"."raw_logs"
+)
+
+select *
+from raw
+  );
+[0m00:10:21.315936 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base"} */
+
+  create view "agentbank"."telemetry"."telemetry_base__dbt_tmp"
+    
+    
+  as (
+    with raw as (
+    select
+        (value->>'session_id') as session_id,
+        (value->>'timestamp')::timestamp as timestamp,
+        (value->>'tool_name') as tool_name,
+        (value->>'tokens_used')::int as tokens_used,
+        (value->>'success')::boolean as success,
+        (value->>'latency_ms')::int as latency_ms
+    from "agentbank"."telemetry"."raw_logs"
+)
+
+select *
+from raw
+  );
+[0m00:10:21.318581 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.0 seconds
+[0m00:10:21.318695 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.0 seconds
+[0m00:10:21.320787 [debug] [Thread-2 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:10:21.321952 [debug] [Thread-1 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base"
+[0m00:10:21.322082 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base-checkpoint"} */
+alter table "agentbank"."telemetry"."telemetry_base-checkpoint" rename to "telemetry_base-checkpoint__dbt_backup"
+[0m00:10:21.322204 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base"} */
+alter table "agentbank"."telemetry"."telemetry_base" rename to "telemetry_base__dbt_backup"
+[0m00:10:21.323165 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m00:10:21.324055 [debug] [Thread-1 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base"
+[0m00:10:21.324171 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base"} */
+alter table "agentbank"."telemetry"."telemetry_base__dbt_tmp" rename to "telemetry_base"
+[0m00:10:21.324300 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m00:10:21.325125 [debug] [Thread-2 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:10:21.325239 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m00:10:21.325359 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base-checkpoint"} */
+alter table "agentbank"."telemetry"."telemetry_base-checkpoint__dbt_tmp" rename to "telemetry_base-checkpoint"
+[0m00:10:21.331190 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: COMMIT
+[0m00:10:21.331349 [debug] [Thread-1 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base"
+[0m00:10:21.331464 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: COMMIT
+[0m00:10:21.332272 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m00:10:21.332862 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: COMMIT
+[0m00:10:21.332978 [debug] [Thread-1 (]: SQL status: COMMIT in 0.0 seconds
+[0m00:10:21.333095 [debug] [Thread-2 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:10:21.335007 [debug] [Thread-1 (]: Applying DROP to: "agentbank"."telemetry"."telemetry_base__dbt_backup"
+[0m00:10:21.335132 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: COMMIT
+[0m00:10:21.336774 [debug] [Thread-1 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base"
+[0m00:10:21.336929 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base"} */
+drop view if exists "agentbank"."telemetry"."telemetry_base__dbt_backup" cascade
+[0m00:10:21.337909 [debug] [Thread-2 (]: SQL status: COMMIT in 0.0 seconds
+[0m00:10:21.338601 [debug] [Thread-2 (]: Applying DROP to: "agentbank"."telemetry"."telemetry_base-checkpoint__dbt_backup"
+[0m00:10:21.338860 [debug] [Thread-2 (]: Using postgres connection "model.agentbank_telemetry.telemetry_base-checkpoint"
+[0m00:10:21.338982 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.telemetry_base-checkpoint"} */
+drop view if exists "agentbank"."telemetry"."telemetry_base-checkpoint__dbt_backup" cascade
+[0m00:10:21.339380 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.0 seconds
+[0m00:10:21.339842 [debug] [Thread-1 (]: Timing info for model.agentbank_telemetry.telemetry_base (execute): 00:10:21.294445 => 00:10:21.339768
+[0m00:10:21.339957 [debug] [Thread-1 (]: On model.agentbank_telemetry.telemetry_base: Close
+[0m00:10:21.340203 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b279a130-2bad-43da-add5-20ad20553149', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1090f6a50>]}
+[0m00:10:21.340402 [info ] [Thread-1 (]: 1 of 4 OK created sql view model telemetry.telemetry_base ...................... [[32mCREATE VIEW[0m in 0.06s]
+[0m00:10:21.340600 [debug] [Thread-1 (]: Finished running node model.agentbank_telemetry.telemetry_base
+[0m00:10:21.340774 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.0 seconds
+[0m00:10:21.341280 [debug] [Thread-2 (]: Timing info for model.agentbank_telemetry.telemetry_base-checkpoint (execute): 00:10:21.288825 => 00:10:21.341206
+[0m00:10:21.341430 [debug] [Thread-4 (]: Began running node model.agentbank_telemetry.reasoning_efficiency-checkpoint
+[0m00:10:21.341544 [debug] [Thread-3 (]: Began running node model.agentbank_telemetry.reasoning_efficiency
+[0m00:10:21.341669 [debug] [Thread-2 (]: On model.agentbank_telemetry.telemetry_base-checkpoint: Close
+[0m00:10:21.341816 [info ] [Thread-4 (]: 4 of 4 START sql view model telemetry.reasoning_efficiency-checkpoint .......... [RUN]
+[0m00:10:21.341973 [info ] [Thread-3 (]: 3 of 4 START sql view model telemetry.reasoning_efficiency ..................... [RUN]
+[0m00:10:21.342222 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b279a130-2bad-43da-add5-20ad20553149', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108ee5d30>]}
+[0m00:10:21.342484 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.agentbank_telemetry.reasoning_efficiency-checkpoint'
+[0m00:10:21.342691 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.agentbank_telemetry.reasoning_efficiency'
+[0m00:10:21.342836 [debug] [Thread-4 (]: Began compiling node model.agentbank_telemetry.reasoning_efficiency-checkpoint
+[0m00:10:21.343012 [info ] [Thread-2 (]: 2 of 4 OK created sql view model telemetry.telemetry_base-checkpoint ........... [[32mCREATE VIEW[0m in 0.06s]
+[0m00:10:21.343151 [debug] [Thread-3 (]: Began compiling node model.agentbank_telemetry.reasoning_efficiency
+[0m00:10:21.344261 [debug] [Thread-4 (]: Writing injected SQL for node "model.agentbank_telemetry.reasoning_efficiency-checkpoint"
+[0m00:10:21.344438 [debug] [Thread-2 (]: Finished running node model.agentbank_telemetry.telemetry_base-checkpoint
+[0m00:10:21.345162 [debug] [Thread-3 (]: Writing injected SQL for node "model.agentbank_telemetry.reasoning_efficiency"
+[0m00:10:21.345461 [debug] [Thread-4 (]: Timing info for model.agentbank_telemetry.reasoning_efficiency-checkpoint (compile): 00:10:21.343228 => 00:10:21.345382
+[0m00:10:21.345588 [debug] [Thread-4 (]: Began executing node model.agentbank_telemetry.reasoning_efficiency-checkpoint
+[0m00:10:21.345740 [debug] [Thread-3 (]: Timing info for model.agentbank_telemetry.reasoning_efficiency (compile): 00:10:21.344510 => 00:10:21.345658
+[0m00:10:21.347109 [debug] [Thread-4 (]: Writing runtime sql for node "model.agentbank_telemetry.reasoning_efficiency-checkpoint"
+[0m00:10:21.347231 [debug] [Thread-3 (]: Began executing node model.agentbank_telemetry.reasoning_efficiency
+[0m00:10:21.348396 [debug] [Thread-3 (]: Writing runtime sql for node "model.agentbank_telemetry.reasoning_efficiency"
+[0m00:10:21.348580 [debug] [Thread-4 (]: Using postgres connection "model.agentbank_telemetry.reasoning_efficiency-checkpoint"
+[0m00:10:21.348705 [debug] [Thread-4 (]: On model.agentbank_telemetry.reasoning_efficiency-checkpoint: BEGIN
+[0m00:10:21.348820 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m00:10:21.349000 [debug] [Thread-3 (]: Using postgres connection "model.agentbank_telemetry.reasoning_efficiency"
+[0m00:10:21.349117 [debug] [Thread-3 (]: On model.agentbank_telemetry.reasoning_efficiency: BEGIN
+[0m00:10:21.349228 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m00:10:21.357172 [debug] [Thread-4 (]: SQL status: BEGIN in 0.0 seconds
+[0m00:10:21.357318 [debug] [Thread-3 (]: SQL status: BEGIN in 0.0 seconds
+[0m00:10:21.357460 [debug] [Thread-4 (]: Using postgres connection "model.agentbank_telemetry.reasoning_efficiency-checkpoint"
+[0m00:10:21.357587 [debug] [Thread-3 (]: Using postgres connection "model.agentbank_telemetry.reasoning_efficiency"
+[0m00:10:21.357739 [debug] [Thread-4 (]: On model.agentbank_telemetry.reasoning_efficiency-checkpoint: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.reasoning_efficiency-checkpoint"} */
+
+  create view "agentbank"."telemetry"."reasoning_efficiency-checkpoint__dbt_tmp"
+    
+    
+  as (
+    with base as (
+    select *
+    from "agentbank"."telemetry"."telemetry_base"
+),
+
+agg as (
+    select
+        session_id,
+        count(*) as total_calls,
+        sum(tokens_used) as total_tokens,
+        avg(latency_ms) as avg_latency,
+        sum(case when success then 1 else 0 end) as success_count,
+        sum(case when not success then 1 else 0 end) as failure_count
+    from base
+    group by session_id
+)
+
+select
+    session_id,
+    total_calls,
+    total_tokens,
+    avg_latency,
+    success_count,
+    failure_count,
+    case 
+        when success_count = 0 then null
+        else total_tokens::float / success_count
+    end as tokens_per_success
+from agg
+  );
+[0m00:10:21.357897 [debug] [Thread-3 (]: On model.agentbank_telemetry.reasoning_efficiency: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.reasoning_efficiency"} */
+
+  create view "agentbank"."telemetry"."reasoning_efficiency__dbt_tmp"
+    
+    
+  as (
+    with base as (
+    select *
+    from "agentbank"."telemetry"."telemetry_base"
+),
+
+agg as (
+    select
+        session_id,
+        count(*) as total_calls,
+        sum(tokens_used) as total_tokens,
+        avg(latency_ms) as avg_latency,
+        sum(case when success then 1 else 0 end) as success_count,
+        sum(case when not success then 1 else 0 end) as failure_count
+    from base
+    group by session_id
+)
+
+select
+    session_id,
+    total_calls,
+    total_tokens,
+    avg_latency,
+    success_count,
+    failure_count,
+    case 
+        when success_count = 0 then null
+        else total_tokens::float / success_count
+    end as tokens_per_success
+from agg
+  );
+[0m00:10:21.361282 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.0 seconds
+[0m00:10:21.361400 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 0.0 seconds
+[0m00:10:21.362372 [debug] [Thread-3 (]: Using postgres connection "model.agentbank_telemetry.reasoning_efficiency"
+[0m00:10:21.363429 [debug] [Thread-4 (]: Using postgres connection "model.agentbank_telemetry.reasoning_efficiency-checkpoint"
+[0m00:10:21.363564 [debug] [Thread-3 (]: On model.agentbank_telemetry.reasoning_efficiency: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.reasoning_efficiency"} */
+alter table "agentbank"."telemetry"."reasoning_efficiency__dbt_tmp" rename to "reasoning_efficiency"
+[0m00:10:21.363710 [debug] [Thread-4 (]: On model.agentbank_telemetry.reasoning_efficiency-checkpoint: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.reasoning_efficiency-checkpoint"} */
+alter table "agentbank"."telemetry"."reasoning_efficiency-checkpoint__dbt_tmp" rename to "reasoning_efficiency-checkpoint"
+[0m00:10:21.364483 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m00:10:21.364597 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m00:10:21.365115 [debug] [Thread-3 (]: On model.agentbank_telemetry.reasoning_efficiency: COMMIT
+[0m00:10:21.365610 [debug] [Thread-4 (]: On model.agentbank_telemetry.reasoning_efficiency-checkpoint: COMMIT
+[0m00:10:21.365724 [debug] [Thread-3 (]: Using postgres connection "model.agentbank_telemetry.reasoning_efficiency"
+[0m00:10:21.365832 [debug] [Thread-4 (]: Using postgres connection "model.agentbank_telemetry.reasoning_efficiency-checkpoint"
+[0m00:10:21.365936 [debug] [Thread-3 (]: On model.agentbank_telemetry.reasoning_efficiency: COMMIT
+[0m00:10:21.366042 [debug] [Thread-4 (]: On model.agentbank_telemetry.reasoning_efficiency-checkpoint: COMMIT
+[0m00:10:21.366994 [debug] [Thread-4 (]: SQL status: COMMIT in 0.0 seconds
+[0m00:10:21.367674 [debug] [Thread-4 (]: Applying DROP to: "agentbank"."telemetry"."reasoning_efficiency-checkpoint__dbt_backup"
+[0m00:10:21.367789 [debug] [Thread-3 (]: SQL status: COMMIT in 0.0 seconds
+[0m00:10:21.368056 [debug] [Thread-4 (]: Using postgres connection "model.agentbank_telemetry.reasoning_efficiency-checkpoint"
+[0m00:10:21.368755 [debug] [Thread-3 (]: Applying DROP to: "agentbank"."telemetry"."reasoning_efficiency__dbt_backup"
+[0m00:10:21.368878 [debug] [Thread-4 (]: On model.agentbank_telemetry.reasoning_efficiency-checkpoint: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.reasoning_efficiency-checkpoint"} */
+drop view if exists "agentbank"."telemetry"."reasoning_efficiency-checkpoint__dbt_backup" cascade
+[0m00:10:21.369134 [debug] [Thread-3 (]: Using postgres connection "model.agentbank_telemetry.reasoning_efficiency"
+[0m00:10:21.369268 [debug] [Thread-3 (]: On model.agentbank_telemetry.reasoning_efficiency: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "agentbank_profile", "target_name": "dev", "node_id": "model.agentbank_telemetry.reasoning_efficiency"} */
+drop view if exists "agentbank"."telemetry"."reasoning_efficiency__dbt_backup" cascade
+[0m00:10:21.369596 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.0 seconds
+[0m00:10:21.370024 [debug] [Thread-4 (]: Timing info for model.agentbank_telemetry.reasoning_efficiency-checkpoint (execute): 00:10:21.345813 => 00:10:21.369954
+[0m00:10:21.370137 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.0 seconds
+[0m00:10:21.370262 [debug] [Thread-4 (]: On model.agentbank_telemetry.reasoning_efficiency-checkpoint: Close
+[0m00:10:21.370717 [debug] [Thread-3 (]: Timing info for model.agentbank_telemetry.reasoning_efficiency (execute): 00:10:21.347323 => 00:10:21.370648
+[0m00:10:21.370941 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b279a130-2bad-43da-add5-20ad20553149', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109227110>]}
+[0m00:10:21.371070 [debug] [Thread-3 (]: On model.agentbank_telemetry.reasoning_efficiency: Close
+[0m00:10:21.371254 [info ] [Thread-4 (]: 4 of 4 OK created sql view model telemetry.reasoning_efficiency-checkpoint ..... [[32mCREATE VIEW[0m in 0.03s]
+[0m00:10:21.371481 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b279a130-2bad-43da-add5-20ad20553149', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10914bbd0>]}
+[0m00:10:21.371659 [debug] [Thread-4 (]: Finished running node model.agentbank_telemetry.reasoning_efficiency-checkpoint
+[0m00:10:21.371815 [info ] [Thread-3 (]: 3 of 4 OK created sql view model telemetry.reasoning_efficiency ................ [[32mCREATE VIEW[0m in 0.03s]
+[0m00:10:21.372025 [debug] [Thread-3 (]: Finished running node model.agentbank_telemetry.reasoning_efficiency
+[0m00:10:21.372608 [debug] [MainThread]: Using postgres connection "master"
+[0m00:10:21.372721 [debug] [MainThread]: On master: BEGIN
+[0m00:10:21.372814 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m00:10:21.380791 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m00:10:21.380893 [debug] [MainThread]: On master: COMMIT
+[0m00:10:21.380980 [debug] [MainThread]: Using postgres connection "master"
+[0m00:10:21.381065 [debug] [MainThread]: On master: COMMIT
+[0m00:10:21.381472 [debug] [MainThread]: SQL status: COMMIT in 0.0 seconds
+[0m00:10:21.381558 [debug] [MainThread]: On master: Close
+[0m00:10:21.381740 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m00:10:21.381827 [debug] [MainThread]: Connection 'model.agentbank_telemetry.telemetry_base' was properly closed.
+[0m00:10:21.381906 [debug] [MainThread]: Connection 'model.agentbank_telemetry.telemetry_base-checkpoint' was properly closed.
+[0m00:10:21.381986 [debug] [MainThread]: Connection 'model.agentbank_telemetry.reasoning_efficiency-checkpoint' was properly closed.
+[0m00:10:21.382063 [debug] [MainThread]: Connection 'model.agentbank_telemetry.reasoning_efficiency' was properly closed.
+[0m00:10:21.382164 [info ] [MainThread]: 
+[0m00:10:21.382269 [info ] [MainThread]: Finished running 4 view models in 0 hours 0 minutes and 0.16 seconds (0.16s).
+[0m00:10:21.382576 [debug] [MainThread]: Command end result
+[0m00:10:21.385368 [info ] [MainThread]: 
+[0m00:10:21.385506 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m00:10:21.385618 [info ] [MainThread]: 
+[0m00:10:21.385743 [info ] [MainThread]: Done. PASS=4 WARN=0 ERROR=0 SKIP=0 TOTAL=4
+[0m00:10:21.387235 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.45046613, "process_user_time": 1.404172, "process_kernel_time": 0.114917, "process_mem_max_rss": "150913024", "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m00:10:21.387411 [debug] [MainThread]: Command `dbt run` succeeded at 00:10:21.387364 after 0.45 seconds
+[0m00:10:21.387542 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1080b6d60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103447460>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1090abe30>]}
+[0m00:10:21.387672 [debug] [MainThread]: Flushing usage events

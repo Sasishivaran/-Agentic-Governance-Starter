@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: agentbank
+    schema: telemetry
+    tables:
+      - name: raw_logs

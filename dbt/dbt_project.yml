@@ -1,0 +1,13 @@
+name: 'agentbank_telemetry'
+version: '1.0.0'
+config-version: 2
+
+profile: 'agentbank_profile'
+
+model-paths: ['models']
+target-path: 'target'
+clean-targets: ['target', 'dbt_packages']
+
+models:
+  agentbank_telemetry:
+    +materialized: view

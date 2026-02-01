@@ -1,0 +1,19 @@
+# Alert rule: Detect potential agent hijacking via excessive 'Delete' tool calls.
+
+alert_name: delete_tool_spike
+description: >
+  Trigger an alert if the agent calls the 'Delete' tool more than 3 times
+  within a 1-minute window for a single session.
+
+conditions:
+  tool_name: "Delete"
+  threshold:
+    count: 3
+    window: "1m"
+
+severity: high
+actions:
+  - type: email
+    target: "oncall@agentbank.example"
+  - type: log
+    target: "security_events"
